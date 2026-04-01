@@ -1,0 +1,28 @@
+.app-title {
+   text-align: center;
+   padding-top: 20px;
+   text-transform: uppercase;
+   font-size: 3em;
+}
+.search-bar {
+  display: flex;
+  gap: 1em;
+  justify-content: center;
+  padding: 50px;
+}
+
+.search-bar input {
+    border: none;
+    outline: none;
+    border-radius: 45px;
+    padding-left: 20px;
+    width: 500px;
+    font-size: 1em;
+    color: rgb(227, 226, 226);
+    background-color: rgb(84, 82, 82);
+}
+.search-bar img {
+    background-color: rgb(98, 97, 97);
+    width: 50px;
+    border-radius: 50%;
+}
